@@ -241,6 +241,14 @@ We believe technology can serve culture, history, and faith when built responsib
 
 ---
 
+## Proposed Project Architecture
+
+For contributors who want to start organizing the codebase, see the proposed repository architecture here:
+
+- [docs/architecture/repository-architecture.md](docs/architecture/repository-architecture.md)
+
+---
+
 # Join the Mission
 
 This is more than an OCR project.
