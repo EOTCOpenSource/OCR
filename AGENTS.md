@@ -8,6 +8,9 @@
 - Do not remove generated-label fields without updating schema, docs, and reconstruction.
 - For paired translation columns, preserve semantic color matching where possible.
 - Rebuild and smoke-test both standalone exes after GUI or generator changes.
+- Keep public non-sensitive generated samples easy to find at
+  `docs/dataset/samples/images/`, with matching labels at
+  `docs/dataset/samples/labels/`, and document those paths in sample docs.
 - Publish order for this project always starts with SaroTek: commit and push the
   completed work to `origin` (`https://github.com/saroltech/OCR.git`) first.
 - After SaroTek has the commit, push the same commit to the open-source
