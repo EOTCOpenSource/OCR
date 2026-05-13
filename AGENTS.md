@@ -8,3 +8,11 @@
 - Do not remove generated-label fields without updating schema, docs, and reconstruction.
 - For paired translation columns, preserve semantic color matching where possible.
 - Rebuild and smoke-test both standalone exes after GUI or generator changes.
+- Publish order for this project always starts with SaroTek: commit and push the
+  completed work to `origin` (`https://github.com/saroltech/OCR.git`) first.
+- After SaroTek has the commit, push the same commit to the open-source
+  community repo `upstream` (`https://github.com/EOTCOpenSource/OCR.git`) on a
+  specific feature branch.
+- Merge into the open-source `main` branch only when the user explicitly asks
+  for that merge, and only after checking that the branch can fast-forward or
+  merge without conflict.
