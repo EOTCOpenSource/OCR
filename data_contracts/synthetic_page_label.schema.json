@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/EOTCOpenSource/OCR/data_contracts/synthetic_page_label.schema.json",
+  "title": "Synthetic Ethiopic OCR page label",
+  "type": "object",
+  "required": ["schema_version", "image", "page", "text", "lines"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "generator": { "type": "object" },
+    "image": {
+      "type": "object",
+      "required": ["file_name", "width", "height", "dpi"],
+      "properties": {
+        "file_name": { "type": "string" },
+        "width": { "type": "integer" },
+        "height": { "type": "integer" },
+        "dpi": { "type": "integer" },
+        "mode": { "type": "string" }
+      }
+    },
+    "page": {
+      "type": "object",
+      "required": ["rotation_degrees", "font_size_points", "line_count", "columns"],
+      "properties": {
+        "rotation_degrees": { "type": "number" },
+        "font_family": { "type": "string" },
+        "size_name": { "type": "string" },
+        "font_size_points": { "type": "number" },
+        "line_count": { "type": "integer" },
+        "columns": { "type": "integer" },
+        "column_mode": { "type": "string" },
+        "text_span": { "type": "number" },
+        "text_area_bbox_xyxy": { "type": "array", "items": { "type": "number" }, "minItems": 4, "maxItems": 4 },
+        "background": { "type": "object" },
+        "continuous_text": { "type": "object" },
+        "degradations": { "type": "array" },
+        "defects": { "type": "array" }
+      }
+    },
+    "text": {
+      "type": "object",
+      "required": ["plain", "normalized", "language_mix"],
+      "properties": {
+        "plain": { "type": "string" },
+        "normalized": { "type": "string" },
+        "language_mix": { "type": "array" },
+        "source_mix": { "type": "array" }
+      }
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "text", "bbox_xyxy", "rotation_degrees", "font_size_points", "words"],
+        "properties": {
+          "id": { "type": "string" },
+          "text": { "type": "string" },
+          "bbox_xyxy": { "type": "array", "items": { "type": "number" }, "minItems": 4, "maxItems": 4 },
+          "rotation_degrees": { "type": "number" },
+          "font_size_points": { "type": "number" },
+          "color_family": { "type": "string" },
+          "rgb": { "type": "array" },
+          "parallel_pair_id": { "type": ["string", "null"] },
+          "parallel_relation": { "type": ["string", "null"] },
+          "semantic_color_group_id": { "type": "string" },
+          "defects": { "type": "array" },
+          "words": { "type": "array" },
+          "chars": { "type": "array" }
+        }
+      }
+    }
+  }
+}

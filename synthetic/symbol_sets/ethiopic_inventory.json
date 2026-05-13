@@ -1,0 +1,3140 @@
+[
+  {
+    "char": "ሀ",
+    "codepoint": "U+1200",
+    "unicode_name": "ETHIOPIC SYLLABLE HA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሁ",
+    "codepoint": "U+1201",
+    "unicode_name": "ETHIOPIC SYLLABLE HU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሂ",
+    "codepoint": "U+1202",
+    "unicode_name": "ETHIOPIC SYLLABLE HI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሃ",
+    "codepoint": "U+1203",
+    "unicode_name": "ETHIOPIC SYLLABLE HAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሄ",
+    "codepoint": "U+1204",
+    "unicode_name": "ETHIOPIC SYLLABLE HEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ህ",
+    "codepoint": "U+1205",
+    "unicode_name": "ETHIOPIC SYLLABLE HE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሆ",
+    "codepoint": "U+1206",
+    "unicode_name": "ETHIOPIC SYLLABLE HO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሇ",
+    "codepoint": "U+1207",
+    "unicode_name": "ETHIOPIC SYLLABLE HOA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ለ",
+    "codepoint": "U+1208",
+    "unicode_name": "ETHIOPIC SYLLABLE LA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሉ",
+    "codepoint": "U+1209",
+    "unicode_name": "ETHIOPIC SYLLABLE LU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሊ",
+    "codepoint": "U+120A",
+    "unicode_name": "ETHIOPIC SYLLABLE LI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ላ",
+    "codepoint": "U+120B",
+    "unicode_name": "ETHIOPIC SYLLABLE LAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሌ",
+    "codepoint": "U+120C",
+    "unicode_name": "ETHIOPIC SYLLABLE LEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ል",
+    "codepoint": "U+120D",
+    "unicode_name": "ETHIOPIC SYLLABLE LE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሎ",
+    "codepoint": "U+120E",
+    "unicode_name": "ETHIOPIC SYLLABLE LO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሏ",
+    "codepoint": "U+120F",
+    "unicode_name": "ETHIOPIC SYLLABLE LWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሐ",
+    "codepoint": "U+1210",
+    "unicode_name": "ETHIOPIC SYLLABLE HHA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሑ",
+    "codepoint": "U+1211",
+    "unicode_name": "ETHIOPIC SYLLABLE HHU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሒ",
+    "codepoint": "U+1212",
+    "unicode_name": "ETHIOPIC SYLLABLE HHI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሓ",
+    "codepoint": "U+1213",
+    "unicode_name": "ETHIOPIC SYLLABLE HHAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሔ",
+    "codepoint": "U+1214",
+    "unicode_name": "ETHIOPIC SYLLABLE HHEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሕ",
+    "codepoint": "U+1215",
+    "unicode_name": "ETHIOPIC SYLLABLE HHE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሖ",
+    "codepoint": "U+1216",
+    "unicode_name": "ETHIOPIC SYLLABLE HHO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሗ",
+    "codepoint": "U+1217",
+    "unicode_name": "ETHIOPIC SYLLABLE HHWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "መ",
+    "codepoint": "U+1218",
+    "unicode_name": "ETHIOPIC SYLLABLE MA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሙ",
+    "codepoint": "U+1219",
+    "unicode_name": "ETHIOPIC SYLLABLE MU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሚ",
+    "codepoint": "U+121A",
+    "unicode_name": "ETHIOPIC SYLLABLE MI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ማ",
+    "codepoint": "U+121B",
+    "unicode_name": "ETHIOPIC SYLLABLE MAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሜ",
+    "codepoint": "U+121C",
+    "unicode_name": "ETHIOPIC SYLLABLE MEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ም",
+    "codepoint": "U+121D",
+    "unicode_name": "ETHIOPIC SYLLABLE ME",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሞ",
+    "codepoint": "U+121E",
+    "unicode_name": "ETHIOPIC SYLLABLE MO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሟ",
+    "codepoint": "U+121F",
+    "unicode_name": "ETHIOPIC SYLLABLE MWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሠ",
+    "codepoint": "U+1220",
+    "unicode_name": "ETHIOPIC SYLLABLE SZA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሡ",
+    "codepoint": "U+1221",
+    "unicode_name": "ETHIOPIC SYLLABLE SZU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሢ",
+    "codepoint": "U+1222",
+    "unicode_name": "ETHIOPIC SYLLABLE SZI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሣ",
+    "codepoint": "U+1223",
+    "unicode_name": "ETHIOPIC SYLLABLE SZAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሤ",
+    "codepoint": "U+1224",
+    "unicode_name": "ETHIOPIC SYLLABLE SZEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሥ",
+    "codepoint": "U+1225",
+    "unicode_name": "ETHIOPIC SYLLABLE SZE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሦ",
+    "codepoint": "U+1226",
+    "unicode_name": "ETHIOPIC SYLLABLE SZO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሧ",
+    "codepoint": "U+1227",
+    "unicode_name": "ETHIOPIC SYLLABLE SZWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ረ",
+    "codepoint": "U+1228",
+    "unicode_name": "ETHIOPIC SYLLABLE RA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሩ",
+    "codepoint": "U+1229",
+    "unicode_name": "ETHIOPIC SYLLABLE RU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሪ",
+    "codepoint": "U+122A",
+    "unicode_name": "ETHIOPIC SYLLABLE RI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ራ",
+    "codepoint": "U+122B",
+    "unicode_name": "ETHIOPIC SYLLABLE RAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሬ",
+    "codepoint": "U+122C",
+    "unicode_name": "ETHIOPIC SYLLABLE REE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ር",
+    "codepoint": "U+122D",
+    "unicode_name": "ETHIOPIC SYLLABLE RE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሮ",
+    "codepoint": "U+122E",
+    "unicode_name": "ETHIOPIC SYLLABLE RO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሯ",
+    "codepoint": "U+122F",
+    "unicode_name": "ETHIOPIC SYLLABLE RWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሰ",
+    "codepoint": "U+1230",
+    "unicode_name": "ETHIOPIC SYLLABLE SA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሱ",
+    "codepoint": "U+1231",
+    "unicode_name": "ETHIOPIC SYLLABLE SU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሲ",
+    "codepoint": "U+1232",
+    "unicode_name": "ETHIOPIC SYLLABLE SI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሳ",
+    "codepoint": "U+1233",
+    "unicode_name": "ETHIOPIC SYLLABLE SAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሴ",
+    "codepoint": "U+1234",
+    "unicode_name": "ETHIOPIC SYLLABLE SEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ስ",
+    "codepoint": "U+1235",
+    "unicode_name": "ETHIOPIC SYLLABLE SE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሶ",
+    "codepoint": "U+1236",
+    "unicode_name": "ETHIOPIC SYLLABLE SO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሷ",
+    "codepoint": "U+1237",
+    "unicode_name": "ETHIOPIC SYLLABLE SWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሸ",
+    "codepoint": "U+1238",
+    "unicode_name": "ETHIOPIC SYLLABLE SHA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሹ",
+    "codepoint": "U+1239",
+    "unicode_name": "ETHIOPIC SYLLABLE SHU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሺ",
+    "codepoint": "U+123A",
+    "unicode_name": "ETHIOPIC SYLLABLE SHI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሻ",
+    "codepoint": "U+123B",
+    "unicode_name": "ETHIOPIC SYLLABLE SHAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሼ",
+    "codepoint": "U+123C",
+    "unicode_name": "ETHIOPIC SYLLABLE SHEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሽ",
+    "codepoint": "U+123D",
+    "unicode_name": "ETHIOPIC SYLLABLE SHE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሾ",
+    "codepoint": "U+123E",
+    "unicode_name": "ETHIOPIC SYLLABLE SHO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ሿ",
+    "codepoint": "U+123F",
+    "unicode_name": "ETHIOPIC SYLLABLE SHWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቀ",
+    "codepoint": "U+1240",
+    "unicode_name": "ETHIOPIC SYLLABLE QA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቁ",
+    "codepoint": "U+1241",
+    "unicode_name": "ETHIOPIC SYLLABLE QU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቂ",
+    "codepoint": "U+1242",
+    "unicode_name": "ETHIOPIC SYLLABLE QI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቃ",
+    "codepoint": "U+1243",
+    "unicode_name": "ETHIOPIC SYLLABLE QAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቄ",
+    "codepoint": "U+1244",
+    "unicode_name": "ETHIOPIC SYLLABLE QEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቅ",
+    "codepoint": "U+1245",
+    "unicode_name": "ETHIOPIC SYLLABLE QE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቆ",
+    "codepoint": "U+1246",
+    "unicode_name": "ETHIOPIC SYLLABLE QO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቇ",
+    "codepoint": "U+1247",
+    "unicode_name": "ETHIOPIC SYLLABLE QOA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቈ",
+    "codepoint": "U+1248",
+    "unicode_name": "ETHIOPIC SYLLABLE QWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቊ",
+    "codepoint": "U+124A",
+    "unicode_name": "ETHIOPIC SYLLABLE QWI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቋ",
+    "codepoint": "U+124B",
+    "unicode_name": "ETHIOPIC SYLLABLE QWAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቌ",
+    "codepoint": "U+124C",
+    "unicode_name": "ETHIOPIC SYLLABLE QWEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቍ",
+    "codepoint": "U+124D",
+    "unicode_name": "ETHIOPIC SYLLABLE QWE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቐ",
+    "codepoint": "U+1250",
+    "unicode_name": "ETHIOPIC SYLLABLE QHA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቑ",
+    "codepoint": "U+1251",
+    "unicode_name": "ETHIOPIC SYLLABLE QHU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቒ",
+    "codepoint": "U+1252",
+    "unicode_name": "ETHIOPIC SYLLABLE QHI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቓ",
+    "codepoint": "U+1253",
+    "unicode_name": "ETHIOPIC SYLLABLE QHAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቔ",
+    "codepoint": "U+1254",
+    "unicode_name": "ETHIOPIC SYLLABLE QHEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቕ",
+    "codepoint": "U+1255",
+    "unicode_name": "ETHIOPIC SYLLABLE QHE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቖ",
+    "codepoint": "U+1256",
+    "unicode_name": "ETHIOPIC SYLLABLE QHO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቘ",
+    "codepoint": "U+1258",
+    "unicode_name": "ETHIOPIC SYLLABLE QHWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቚ",
+    "codepoint": "U+125A",
+    "unicode_name": "ETHIOPIC SYLLABLE QHWI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቛ",
+    "codepoint": "U+125B",
+    "unicode_name": "ETHIOPIC SYLLABLE QHWAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቜ",
+    "codepoint": "U+125C",
+    "unicode_name": "ETHIOPIC SYLLABLE QHWEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቝ",
+    "codepoint": "U+125D",
+    "unicode_name": "ETHIOPIC SYLLABLE QHWE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "በ",
+    "codepoint": "U+1260",
+    "unicode_name": "ETHIOPIC SYLLABLE BA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቡ",
+    "codepoint": "U+1261",
+    "unicode_name": "ETHIOPIC SYLLABLE BU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቢ",
+    "codepoint": "U+1262",
+    "unicode_name": "ETHIOPIC SYLLABLE BI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ባ",
+    "codepoint": "U+1263",
+    "unicode_name": "ETHIOPIC SYLLABLE BAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቤ",
+    "codepoint": "U+1264",
+    "unicode_name": "ETHIOPIC SYLLABLE BEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ብ",
+    "codepoint": "U+1265",
+    "unicode_name": "ETHIOPIC SYLLABLE BE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቦ",
+    "codepoint": "U+1266",
+    "unicode_name": "ETHIOPIC SYLLABLE BO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቧ",
+    "codepoint": "U+1267",
+    "unicode_name": "ETHIOPIC SYLLABLE BWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቨ",
+    "codepoint": "U+1268",
+    "unicode_name": "ETHIOPIC SYLLABLE VA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቩ",
+    "codepoint": "U+1269",
+    "unicode_name": "ETHIOPIC SYLLABLE VU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቪ",
+    "codepoint": "U+126A",
+    "unicode_name": "ETHIOPIC SYLLABLE VI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቫ",
+    "codepoint": "U+126B",
+    "unicode_name": "ETHIOPIC SYLLABLE VAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቬ",
+    "codepoint": "U+126C",
+    "unicode_name": "ETHIOPIC SYLLABLE VEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቭ",
+    "codepoint": "U+126D",
+    "unicode_name": "ETHIOPIC SYLLABLE VE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቮ",
+    "codepoint": "U+126E",
+    "unicode_name": "ETHIOPIC SYLLABLE VO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቯ",
+    "codepoint": "U+126F",
+    "unicode_name": "ETHIOPIC SYLLABLE VWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ተ",
+    "codepoint": "U+1270",
+    "unicode_name": "ETHIOPIC SYLLABLE TA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቱ",
+    "codepoint": "U+1271",
+    "unicode_name": "ETHIOPIC SYLLABLE TU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቲ",
+    "codepoint": "U+1272",
+    "unicode_name": "ETHIOPIC SYLLABLE TI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ታ",
+    "codepoint": "U+1273",
+    "unicode_name": "ETHIOPIC SYLLABLE TAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቴ",
+    "codepoint": "U+1274",
+    "unicode_name": "ETHIOPIC SYLLABLE TEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ት",
+    "codepoint": "U+1275",
+    "unicode_name": "ETHIOPIC SYLLABLE TE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቶ",
+    "codepoint": "U+1276",
+    "unicode_name": "ETHIOPIC SYLLABLE TO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቷ",
+    "codepoint": "U+1277",
+    "unicode_name": "ETHIOPIC SYLLABLE TWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቸ",
+    "codepoint": "U+1278",
+    "unicode_name": "ETHIOPIC SYLLABLE CA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቹ",
+    "codepoint": "U+1279",
+    "unicode_name": "ETHIOPIC SYLLABLE CU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቺ",
+    "codepoint": "U+127A",
+    "unicode_name": "ETHIOPIC SYLLABLE CI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቻ",
+    "codepoint": "U+127B",
+    "unicode_name": "ETHIOPIC SYLLABLE CAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቼ",
+    "codepoint": "U+127C",
+    "unicode_name": "ETHIOPIC SYLLABLE CEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ች",
+    "codepoint": "U+127D",
+    "unicode_name": "ETHIOPIC SYLLABLE CE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቾ",
+    "codepoint": "U+127E",
+    "unicode_name": "ETHIOPIC SYLLABLE CO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ቿ",
+    "codepoint": "U+127F",
+    "unicode_name": "ETHIOPIC SYLLABLE CWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኀ",
+    "codepoint": "U+1280",
+    "unicode_name": "ETHIOPIC SYLLABLE XA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኁ",
+    "codepoint": "U+1281",
+    "unicode_name": "ETHIOPIC SYLLABLE XU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኂ",
+    "codepoint": "U+1282",
+    "unicode_name": "ETHIOPIC SYLLABLE XI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኃ",
+    "codepoint": "U+1283",
+    "unicode_name": "ETHIOPIC SYLLABLE XAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኄ",
+    "codepoint": "U+1284",
+    "unicode_name": "ETHIOPIC SYLLABLE XEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኅ",
+    "codepoint": "U+1285",
+    "unicode_name": "ETHIOPIC SYLLABLE XE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኆ",
+    "codepoint": "U+1286",
+    "unicode_name": "ETHIOPIC SYLLABLE XO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኇ",
+    "codepoint": "U+1287",
+    "unicode_name": "ETHIOPIC SYLLABLE XOA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኈ",
+    "codepoint": "U+1288",
+    "unicode_name": "ETHIOPIC SYLLABLE XWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኊ",
+    "codepoint": "U+128A",
+    "unicode_name": "ETHIOPIC SYLLABLE XWI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኋ",
+    "codepoint": "U+128B",
+    "unicode_name": "ETHIOPIC SYLLABLE XWAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኌ",
+    "codepoint": "U+128C",
+    "unicode_name": "ETHIOPIC SYLLABLE XWEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኍ",
+    "codepoint": "U+128D",
+    "unicode_name": "ETHIOPIC SYLLABLE XWE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ነ",
+    "codepoint": "U+1290",
+    "unicode_name": "ETHIOPIC SYLLABLE NA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኑ",
+    "codepoint": "U+1291",
+    "unicode_name": "ETHIOPIC SYLLABLE NU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኒ",
+    "codepoint": "U+1292",
+    "unicode_name": "ETHIOPIC SYLLABLE NI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ና",
+    "codepoint": "U+1293",
+    "unicode_name": "ETHIOPIC SYLLABLE NAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኔ",
+    "codepoint": "U+1294",
+    "unicode_name": "ETHIOPIC SYLLABLE NEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ን",
+    "codepoint": "U+1295",
+    "unicode_name": "ETHIOPIC SYLLABLE NE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኖ",
+    "codepoint": "U+1296",
+    "unicode_name": "ETHIOPIC SYLLABLE NO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኗ",
+    "codepoint": "U+1297",
+    "unicode_name": "ETHIOPIC SYLLABLE NWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኘ",
+    "codepoint": "U+1298",
+    "unicode_name": "ETHIOPIC SYLLABLE NYA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኙ",
+    "codepoint": "U+1299",
+    "unicode_name": "ETHIOPIC SYLLABLE NYU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኚ",
+    "codepoint": "U+129A",
+    "unicode_name": "ETHIOPIC SYLLABLE NYI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኛ",
+    "codepoint": "U+129B",
+    "unicode_name": "ETHIOPIC SYLLABLE NYAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኜ",
+    "codepoint": "U+129C",
+    "unicode_name": "ETHIOPIC SYLLABLE NYEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኝ",
+    "codepoint": "U+129D",
+    "unicode_name": "ETHIOPIC SYLLABLE NYE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኞ",
+    "codepoint": "U+129E",
+    "unicode_name": "ETHIOPIC SYLLABLE NYO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኟ",
+    "codepoint": "U+129F",
+    "unicode_name": "ETHIOPIC SYLLABLE NYWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "አ",
+    "codepoint": "U+12A0",
+    "unicode_name": "ETHIOPIC SYLLABLE GLOTTAL A",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኡ",
+    "codepoint": "U+12A1",
+    "unicode_name": "ETHIOPIC SYLLABLE GLOTTAL U",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኢ",
+    "codepoint": "U+12A2",
+    "unicode_name": "ETHIOPIC SYLLABLE GLOTTAL I",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኣ",
+    "codepoint": "U+12A3",
+    "unicode_name": "ETHIOPIC SYLLABLE GLOTTAL AA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኤ",
+    "codepoint": "U+12A4",
+    "unicode_name": "ETHIOPIC SYLLABLE GLOTTAL EE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "እ",
+    "codepoint": "U+12A5",
+    "unicode_name": "ETHIOPIC SYLLABLE GLOTTAL E",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኦ",
+    "codepoint": "U+12A6",
+    "unicode_name": "ETHIOPIC SYLLABLE GLOTTAL O",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኧ",
+    "codepoint": "U+12A7",
+    "unicode_name": "ETHIOPIC SYLLABLE GLOTTAL WA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ከ",
+    "codepoint": "U+12A8",
+    "unicode_name": "ETHIOPIC SYLLABLE KA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኩ",
+    "codepoint": "U+12A9",
+    "unicode_name": "ETHIOPIC SYLLABLE KU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኪ",
+    "codepoint": "U+12AA",
+    "unicode_name": "ETHIOPIC SYLLABLE KI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ካ",
+    "codepoint": "U+12AB",
+    "unicode_name": "ETHIOPIC SYLLABLE KAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኬ",
+    "codepoint": "U+12AC",
+    "unicode_name": "ETHIOPIC SYLLABLE KEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ክ",
+    "codepoint": "U+12AD",
+    "unicode_name": "ETHIOPIC SYLLABLE KE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኮ",
+    "codepoint": "U+12AE",
+    "unicode_name": "ETHIOPIC SYLLABLE KO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኯ",
+    "codepoint": "U+12AF",
+    "unicode_name": "ETHIOPIC SYLLABLE KOA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኰ",
+    "codepoint": "U+12B0",
+    "unicode_name": "ETHIOPIC SYLLABLE KWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኲ",
+    "codepoint": "U+12B2",
+    "unicode_name": "ETHIOPIC SYLLABLE KWI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኳ",
+    "codepoint": "U+12B3",
+    "unicode_name": "ETHIOPIC SYLLABLE KWAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኴ",
+    "codepoint": "U+12B4",
+    "unicode_name": "ETHIOPIC SYLLABLE KWEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኵ",
+    "codepoint": "U+12B5",
+    "unicode_name": "ETHIOPIC SYLLABLE KWE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኸ",
+    "codepoint": "U+12B8",
+    "unicode_name": "ETHIOPIC SYLLABLE KXA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኹ",
+    "codepoint": "U+12B9",
+    "unicode_name": "ETHIOPIC SYLLABLE KXU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኺ",
+    "codepoint": "U+12BA",
+    "unicode_name": "ETHIOPIC SYLLABLE KXI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኻ",
+    "codepoint": "U+12BB",
+    "unicode_name": "ETHIOPIC SYLLABLE KXAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኼ",
+    "codepoint": "U+12BC",
+    "unicode_name": "ETHIOPIC SYLLABLE KXEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኽ",
+    "codepoint": "U+12BD",
+    "unicode_name": "ETHIOPIC SYLLABLE KXE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ኾ",
+    "codepoint": "U+12BE",
+    "unicode_name": "ETHIOPIC SYLLABLE KXO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዀ",
+    "codepoint": "U+12C0",
+    "unicode_name": "ETHIOPIC SYLLABLE KXWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዂ",
+    "codepoint": "U+12C2",
+    "unicode_name": "ETHIOPIC SYLLABLE KXWI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዃ",
+    "codepoint": "U+12C3",
+    "unicode_name": "ETHIOPIC SYLLABLE KXWAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዄ",
+    "codepoint": "U+12C4",
+    "unicode_name": "ETHIOPIC SYLLABLE KXWEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዅ",
+    "codepoint": "U+12C5",
+    "unicode_name": "ETHIOPIC SYLLABLE KXWE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ወ",
+    "codepoint": "U+12C8",
+    "unicode_name": "ETHIOPIC SYLLABLE WA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዉ",
+    "codepoint": "U+12C9",
+    "unicode_name": "ETHIOPIC SYLLABLE WU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዊ",
+    "codepoint": "U+12CA",
+    "unicode_name": "ETHIOPIC SYLLABLE WI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዋ",
+    "codepoint": "U+12CB",
+    "unicode_name": "ETHIOPIC SYLLABLE WAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዌ",
+    "codepoint": "U+12CC",
+    "unicode_name": "ETHIOPIC SYLLABLE WEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ው",
+    "codepoint": "U+12CD",
+    "unicode_name": "ETHIOPIC SYLLABLE WE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዎ",
+    "codepoint": "U+12CE",
+    "unicode_name": "ETHIOPIC SYLLABLE WO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዏ",
+    "codepoint": "U+12CF",
+    "unicode_name": "ETHIOPIC SYLLABLE WOA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዐ",
+    "codepoint": "U+12D0",
+    "unicode_name": "ETHIOPIC SYLLABLE PHARYNGEAL A",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዑ",
+    "codepoint": "U+12D1",
+    "unicode_name": "ETHIOPIC SYLLABLE PHARYNGEAL U",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዒ",
+    "codepoint": "U+12D2",
+    "unicode_name": "ETHIOPIC SYLLABLE PHARYNGEAL I",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዓ",
+    "codepoint": "U+12D3",
+    "unicode_name": "ETHIOPIC SYLLABLE PHARYNGEAL AA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዔ",
+    "codepoint": "U+12D4",
+    "unicode_name": "ETHIOPIC SYLLABLE PHARYNGEAL EE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዕ",
+    "codepoint": "U+12D5",
+    "unicode_name": "ETHIOPIC SYLLABLE PHARYNGEAL E",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዖ",
+    "codepoint": "U+12D6",
+    "unicode_name": "ETHIOPIC SYLLABLE PHARYNGEAL O",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዘ",
+    "codepoint": "U+12D8",
+    "unicode_name": "ETHIOPIC SYLLABLE ZA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዙ",
+    "codepoint": "U+12D9",
+    "unicode_name": "ETHIOPIC SYLLABLE ZU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዚ",
+    "codepoint": "U+12DA",
+    "unicode_name": "ETHIOPIC SYLLABLE ZI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዛ",
+    "codepoint": "U+12DB",
+    "unicode_name": "ETHIOPIC SYLLABLE ZAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዜ",
+    "codepoint": "U+12DC",
+    "unicode_name": "ETHIOPIC SYLLABLE ZEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዝ",
+    "codepoint": "U+12DD",
+    "unicode_name": "ETHIOPIC SYLLABLE ZE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዞ",
+    "codepoint": "U+12DE",
+    "unicode_name": "ETHIOPIC SYLLABLE ZO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዟ",
+    "codepoint": "U+12DF",
+    "unicode_name": "ETHIOPIC SYLLABLE ZWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዠ",
+    "codepoint": "U+12E0",
+    "unicode_name": "ETHIOPIC SYLLABLE ZHA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዡ",
+    "codepoint": "U+12E1",
+    "unicode_name": "ETHIOPIC SYLLABLE ZHU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዢ",
+    "codepoint": "U+12E2",
+    "unicode_name": "ETHIOPIC SYLLABLE ZHI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዣ",
+    "codepoint": "U+12E3",
+    "unicode_name": "ETHIOPIC SYLLABLE ZHAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዤ",
+    "codepoint": "U+12E4",
+    "unicode_name": "ETHIOPIC SYLLABLE ZHEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዥ",
+    "codepoint": "U+12E5",
+    "unicode_name": "ETHIOPIC SYLLABLE ZHE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዦ",
+    "codepoint": "U+12E6",
+    "unicode_name": "ETHIOPIC SYLLABLE ZHO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዧ",
+    "codepoint": "U+12E7",
+    "unicode_name": "ETHIOPIC SYLLABLE ZHWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "የ",
+    "codepoint": "U+12E8",
+    "unicode_name": "ETHIOPIC SYLLABLE YA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዩ",
+    "codepoint": "U+12E9",
+    "unicode_name": "ETHIOPIC SYLLABLE YU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዪ",
+    "codepoint": "U+12EA",
+    "unicode_name": "ETHIOPIC SYLLABLE YI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ያ",
+    "codepoint": "U+12EB",
+    "unicode_name": "ETHIOPIC SYLLABLE YAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዬ",
+    "codepoint": "U+12EC",
+    "unicode_name": "ETHIOPIC SYLLABLE YEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ይ",
+    "codepoint": "U+12ED",
+    "unicode_name": "ETHIOPIC SYLLABLE YE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዮ",
+    "codepoint": "U+12EE",
+    "unicode_name": "ETHIOPIC SYLLABLE YO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዯ",
+    "codepoint": "U+12EF",
+    "unicode_name": "ETHIOPIC SYLLABLE YOA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ደ",
+    "codepoint": "U+12F0",
+    "unicode_name": "ETHIOPIC SYLLABLE DA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዱ",
+    "codepoint": "U+12F1",
+    "unicode_name": "ETHIOPIC SYLLABLE DU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዲ",
+    "codepoint": "U+12F2",
+    "unicode_name": "ETHIOPIC SYLLABLE DI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዳ",
+    "codepoint": "U+12F3",
+    "unicode_name": "ETHIOPIC SYLLABLE DAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዴ",
+    "codepoint": "U+12F4",
+    "unicode_name": "ETHIOPIC SYLLABLE DEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ድ",
+    "codepoint": "U+12F5",
+    "unicode_name": "ETHIOPIC SYLLABLE DE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዶ",
+    "codepoint": "U+12F6",
+    "unicode_name": "ETHIOPIC SYLLABLE DO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዷ",
+    "codepoint": "U+12F7",
+    "unicode_name": "ETHIOPIC SYLLABLE DWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዸ",
+    "codepoint": "U+12F8",
+    "unicode_name": "ETHIOPIC SYLLABLE DDA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዹ",
+    "codepoint": "U+12F9",
+    "unicode_name": "ETHIOPIC SYLLABLE DDU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዺ",
+    "codepoint": "U+12FA",
+    "unicode_name": "ETHIOPIC SYLLABLE DDI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዻ",
+    "codepoint": "U+12FB",
+    "unicode_name": "ETHIOPIC SYLLABLE DDAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዼ",
+    "codepoint": "U+12FC",
+    "unicode_name": "ETHIOPIC SYLLABLE DDEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዽ",
+    "codepoint": "U+12FD",
+    "unicode_name": "ETHIOPIC SYLLABLE DDE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዾ",
+    "codepoint": "U+12FE",
+    "unicode_name": "ETHIOPIC SYLLABLE DDO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ዿ",
+    "codepoint": "U+12FF",
+    "unicode_name": "ETHIOPIC SYLLABLE DDWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጀ",
+    "codepoint": "U+1300",
+    "unicode_name": "ETHIOPIC SYLLABLE JA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጁ",
+    "codepoint": "U+1301",
+    "unicode_name": "ETHIOPIC SYLLABLE JU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጂ",
+    "codepoint": "U+1302",
+    "unicode_name": "ETHIOPIC SYLLABLE JI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጃ",
+    "codepoint": "U+1303",
+    "unicode_name": "ETHIOPIC SYLLABLE JAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጄ",
+    "codepoint": "U+1304",
+    "unicode_name": "ETHIOPIC SYLLABLE JEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጅ",
+    "codepoint": "U+1305",
+    "unicode_name": "ETHIOPIC SYLLABLE JE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጆ",
+    "codepoint": "U+1306",
+    "unicode_name": "ETHIOPIC SYLLABLE JO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጇ",
+    "codepoint": "U+1307",
+    "unicode_name": "ETHIOPIC SYLLABLE JWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ገ",
+    "codepoint": "U+1308",
+    "unicode_name": "ETHIOPIC SYLLABLE GA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጉ",
+    "codepoint": "U+1309",
+    "unicode_name": "ETHIOPIC SYLLABLE GU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጊ",
+    "codepoint": "U+130A",
+    "unicode_name": "ETHIOPIC SYLLABLE GI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጋ",
+    "codepoint": "U+130B",
+    "unicode_name": "ETHIOPIC SYLLABLE GAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጌ",
+    "codepoint": "U+130C",
+    "unicode_name": "ETHIOPIC SYLLABLE GEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ግ",
+    "codepoint": "U+130D",
+    "unicode_name": "ETHIOPIC SYLLABLE GE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጎ",
+    "codepoint": "U+130E",
+    "unicode_name": "ETHIOPIC SYLLABLE GO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጏ",
+    "codepoint": "U+130F",
+    "unicode_name": "ETHIOPIC SYLLABLE GOA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጐ",
+    "codepoint": "U+1310",
+    "unicode_name": "ETHIOPIC SYLLABLE GWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጒ",
+    "codepoint": "U+1312",
+    "unicode_name": "ETHIOPIC SYLLABLE GWI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጓ",
+    "codepoint": "U+1313",
+    "unicode_name": "ETHIOPIC SYLLABLE GWAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጔ",
+    "codepoint": "U+1314",
+    "unicode_name": "ETHIOPIC SYLLABLE GWEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጕ",
+    "codepoint": "U+1315",
+    "unicode_name": "ETHIOPIC SYLLABLE GWE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጘ",
+    "codepoint": "U+1318",
+    "unicode_name": "ETHIOPIC SYLLABLE GGA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጙ",
+    "codepoint": "U+1319",
+    "unicode_name": "ETHIOPIC SYLLABLE GGU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጚ",
+    "codepoint": "U+131A",
+    "unicode_name": "ETHIOPIC SYLLABLE GGI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጛ",
+    "codepoint": "U+131B",
+    "unicode_name": "ETHIOPIC SYLLABLE GGAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጜ",
+    "codepoint": "U+131C",
+    "unicode_name": "ETHIOPIC SYLLABLE GGEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጝ",
+    "codepoint": "U+131D",
+    "unicode_name": "ETHIOPIC SYLLABLE GGE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጞ",
+    "codepoint": "U+131E",
+    "unicode_name": "ETHIOPIC SYLLABLE GGO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጟ",
+    "codepoint": "U+131F",
+    "unicode_name": "ETHIOPIC SYLLABLE GGWAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጠ",
+    "codepoint": "U+1320",
+    "unicode_name": "ETHIOPIC SYLLABLE THA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጡ",
+    "codepoint": "U+1321",
+    "unicode_name": "ETHIOPIC SYLLABLE THU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጢ",
+    "codepoint": "U+1322",
+    "unicode_name": "ETHIOPIC SYLLABLE THI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጣ",
+    "codepoint": "U+1323",
+    "unicode_name": "ETHIOPIC SYLLABLE THAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጤ",
+    "codepoint": "U+1324",
+    "unicode_name": "ETHIOPIC SYLLABLE THEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጥ",
+    "codepoint": "U+1325",
+    "unicode_name": "ETHIOPIC SYLLABLE THE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጦ",
+    "codepoint": "U+1326",
+    "unicode_name": "ETHIOPIC SYLLABLE THO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጧ",
+    "codepoint": "U+1327",
+    "unicode_name": "ETHIOPIC SYLLABLE THWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጨ",
+    "codepoint": "U+1328",
+    "unicode_name": "ETHIOPIC SYLLABLE CHA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጩ",
+    "codepoint": "U+1329",
+    "unicode_name": "ETHIOPIC SYLLABLE CHU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጪ",
+    "codepoint": "U+132A",
+    "unicode_name": "ETHIOPIC SYLLABLE CHI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጫ",
+    "codepoint": "U+132B",
+    "unicode_name": "ETHIOPIC SYLLABLE CHAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጬ",
+    "codepoint": "U+132C",
+    "unicode_name": "ETHIOPIC SYLLABLE CHEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጭ",
+    "codepoint": "U+132D",
+    "unicode_name": "ETHIOPIC SYLLABLE CHE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጮ",
+    "codepoint": "U+132E",
+    "unicode_name": "ETHIOPIC SYLLABLE CHO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጯ",
+    "codepoint": "U+132F",
+    "unicode_name": "ETHIOPIC SYLLABLE CHWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጰ",
+    "codepoint": "U+1330",
+    "unicode_name": "ETHIOPIC SYLLABLE PHA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጱ",
+    "codepoint": "U+1331",
+    "unicode_name": "ETHIOPIC SYLLABLE PHU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጲ",
+    "codepoint": "U+1332",
+    "unicode_name": "ETHIOPIC SYLLABLE PHI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጳ",
+    "codepoint": "U+1333",
+    "unicode_name": "ETHIOPIC SYLLABLE PHAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጴ",
+    "codepoint": "U+1334",
+    "unicode_name": "ETHIOPIC SYLLABLE PHEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጵ",
+    "codepoint": "U+1335",
+    "unicode_name": "ETHIOPIC SYLLABLE PHE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጶ",
+    "codepoint": "U+1336",
+    "unicode_name": "ETHIOPIC SYLLABLE PHO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጷ",
+    "codepoint": "U+1337",
+    "unicode_name": "ETHIOPIC SYLLABLE PHWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጸ",
+    "codepoint": "U+1338",
+    "unicode_name": "ETHIOPIC SYLLABLE TSA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጹ",
+    "codepoint": "U+1339",
+    "unicode_name": "ETHIOPIC SYLLABLE TSU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጺ",
+    "codepoint": "U+133A",
+    "unicode_name": "ETHIOPIC SYLLABLE TSI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጻ",
+    "codepoint": "U+133B",
+    "unicode_name": "ETHIOPIC SYLLABLE TSAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጼ",
+    "codepoint": "U+133C",
+    "unicode_name": "ETHIOPIC SYLLABLE TSEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጽ",
+    "codepoint": "U+133D",
+    "unicode_name": "ETHIOPIC SYLLABLE TSE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጾ",
+    "codepoint": "U+133E",
+    "unicode_name": "ETHIOPIC SYLLABLE TSO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ጿ",
+    "codepoint": "U+133F",
+    "unicode_name": "ETHIOPIC SYLLABLE TSWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፀ",
+    "codepoint": "U+1340",
+    "unicode_name": "ETHIOPIC SYLLABLE TZA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፁ",
+    "codepoint": "U+1341",
+    "unicode_name": "ETHIOPIC SYLLABLE TZU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፂ",
+    "codepoint": "U+1342",
+    "unicode_name": "ETHIOPIC SYLLABLE TZI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፃ",
+    "codepoint": "U+1343",
+    "unicode_name": "ETHIOPIC SYLLABLE TZAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፄ",
+    "codepoint": "U+1344",
+    "unicode_name": "ETHIOPIC SYLLABLE TZEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፅ",
+    "codepoint": "U+1345",
+    "unicode_name": "ETHIOPIC SYLLABLE TZE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፆ",
+    "codepoint": "U+1346",
+    "unicode_name": "ETHIOPIC SYLLABLE TZO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፇ",
+    "codepoint": "U+1347",
+    "unicode_name": "ETHIOPIC SYLLABLE TZOA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፈ",
+    "codepoint": "U+1348",
+    "unicode_name": "ETHIOPIC SYLLABLE FA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፉ",
+    "codepoint": "U+1349",
+    "unicode_name": "ETHIOPIC SYLLABLE FU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፊ",
+    "codepoint": "U+134A",
+    "unicode_name": "ETHIOPIC SYLLABLE FI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፋ",
+    "codepoint": "U+134B",
+    "unicode_name": "ETHIOPIC SYLLABLE FAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፌ",
+    "codepoint": "U+134C",
+    "unicode_name": "ETHIOPIC SYLLABLE FEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፍ",
+    "codepoint": "U+134D",
+    "unicode_name": "ETHIOPIC SYLLABLE FE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፎ",
+    "codepoint": "U+134E",
+    "unicode_name": "ETHIOPIC SYLLABLE FO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፏ",
+    "codepoint": "U+134F",
+    "unicode_name": "ETHIOPIC SYLLABLE FWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፐ",
+    "codepoint": "U+1350",
+    "unicode_name": "ETHIOPIC SYLLABLE PA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፑ",
+    "codepoint": "U+1351",
+    "unicode_name": "ETHIOPIC SYLLABLE PU",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፒ",
+    "codepoint": "U+1352",
+    "unicode_name": "ETHIOPIC SYLLABLE PI",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፓ",
+    "codepoint": "U+1353",
+    "unicode_name": "ETHIOPIC SYLLABLE PAA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፔ",
+    "codepoint": "U+1354",
+    "unicode_name": "ETHIOPIC SYLLABLE PEE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፕ",
+    "codepoint": "U+1355",
+    "unicode_name": "ETHIOPIC SYLLABLE PE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፖ",
+    "codepoint": "U+1356",
+    "unicode_name": "ETHIOPIC SYLLABLE PO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፗ",
+    "codepoint": "U+1357",
+    "unicode_name": "ETHIOPIC SYLLABLE PWA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፘ",
+    "codepoint": "U+1358",
+    "unicode_name": "ETHIOPIC SYLLABLE RYA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፙ",
+    "codepoint": "U+1359",
+    "unicode_name": "ETHIOPIC SYLLABLE MYA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ፚ",
+    "codepoint": "U+135A",
+    "unicode_name": "ETHIOPIC SYLLABLE FYA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፝",
+    "codepoint": "U+135D",
+    "unicode_name": "ETHIOPIC COMBINING GEMINATION AND VOWEL LENGTH MARK",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፞",
+    "codepoint": "U+135E",
+    "unicode_name": "ETHIOPIC COMBINING VOWEL LENGTH MARK",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፟",
+    "codepoint": "U+135F",
+    "unicode_name": "ETHIOPIC COMBINING GEMINATION MARK",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፠",
+    "codepoint": "U+1360",
+    "unicode_name": "ETHIOPIC SECTION MARK",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፡",
+    "codepoint": "U+1361",
+    "unicode_name": "ETHIOPIC WORDSPACE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "።",
+    "codepoint": "U+1362",
+    "unicode_name": "ETHIOPIC FULL STOP",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፣",
+    "codepoint": "U+1363",
+    "unicode_name": "ETHIOPIC COMMA",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፤",
+    "codepoint": "U+1364",
+    "unicode_name": "ETHIOPIC SEMICOLON",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፥",
+    "codepoint": "U+1365",
+    "unicode_name": "ETHIOPIC COLON",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፦",
+    "codepoint": "U+1366",
+    "unicode_name": "ETHIOPIC PREFACE COLON",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፧",
+    "codepoint": "U+1367",
+    "unicode_name": "ETHIOPIC QUESTION MARK",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፨",
+    "codepoint": "U+1368",
+    "unicode_name": "ETHIOPIC PARAGRAPH SEPARATOR",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፩",
+    "codepoint": "U+1369",
+    "unicode_name": "ETHIOPIC DIGIT ONE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፪",
+    "codepoint": "U+136A",
+    "unicode_name": "ETHIOPIC DIGIT TWO",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፫",
+    "codepoint": "U+136B",
+    "unicode_name": "ETHIOPIC DIGIT THREE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፬",
+    "codepoint": "U+136C",
+    "unicode_name": "ETHIOPIC DIGIT FOUR",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፭",
+    "codepoint": "U+136D",
+    "unicode_name": "ETHIOPIC DIGIT FIVE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፮",
+    "codepoint": "U+136E",
+    "unicode_name": "ETHIOPIC DIGIT SIX",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፯",
+    "codepoint": "U+136F",
+    "unicode_name": "ETHIOPIC DIGIT SEVEN",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፰",
+    "codepoint": "U+1370",
+    "unicode_name": "ETHIOPIC DIGIT EIGHT",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፱",
+    "codepoint": "U+1371",
+    "unicode_name": "ETHIOPIC DIGIT NINE",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፲",
+    "codepoint": "U+1372",
+    "unicode_name": "ETHIOPIC NUMBER TEN",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፳",
+    "codepoint": "U+1373",
+    "unicode_name": "ETHIOPIC NUMBER TWENTY",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፴",
+    "codepoint": "U+1374",
+    "unicode_name": "ETHIOPIC NUMBER THIRTY",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፵",
+    "codepoint": "U+1375",
+    "unicode_name": "ETHIOPIC NUMBER FORTY",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፶",
+    "codepoint": "U+1376",
+    "unicode_name": "ETHIOPIC NUMBER FIFTY",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፷",
+    "codepoint": "U+1377",
+    "unicode_name": "ETHIOPIC NUMBER SIXTY",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፸",
+    "codepoint": "U+1378",
+    "unicode_name": "ETHIOPIC NUMBER SEVENTY",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፹",
+    "codepoint": "U+1379",
+    "unicode_name": "ETHIOPIC NUMBER EIGHTY",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፺",
+    "codepoint": "U+137A",
+    "unicode_name": "ETHIOPIC NUMBER NINETY",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፻",
+    "codepoint": "U+137B",
+    "unicode_name": "ETHIOPIC NUMBER HUNDRED",
+    "block": "ethiopic"
+  },
+  {
+    "char": "፼",
+    "codepoint": "U+137C",
+    "unicode_name": "ETHIOPIC NUMBER TEN THOUSAND",
+    "block": "ethiopic"
+  },
+  {
+    "char": "ᎀ",
+    "codepoint": "U+1380",
+    "unicode_name": "ETHIOPIC SYLLABLE SEBATBEIT MWA",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ᎁ",
+    "codepoint": "U+1381",
+    "unicode_name": "ETHIOPIC SYLLABLE MWI",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ᎂ",
+    "codepoint": "U+1382",
+    "unicode_name": "ETHIOPIC SYLLABLE MWEE",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ᎃ",
+    "codepoint": "U+1383",
+    "unicode_name": "ETHIOPIC SYLLABLE MWE",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ᎄ",
+    "codepoint": "U+1384",
+    "unicode_name": "ETHIOPIC SYLLABLE SEBATBEIT BWA",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ᎅ",
+    "codepoint": "U+1385",
+    "unicode_name": "ETHIOPIC SYLLABLE BWI",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ᎆ",
+    "codepoint": "U+1386",
+    "unicode_name": "ETHIOPIC SYLLABLE BWEE",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ᎇ",
+    "codepoint": "U+1387",
+    "unicode_name": "ETHIOPIC SYLLABLE BWE",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ᎈ",
+    "codepoint": "U+1388",
+    "unicode_name": "ETHIOPIC SYLLABLE SEBATBEIT FWA",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ᎉ",
+    "codepoint": "U+1389",
+    "unicode_name": "ETHIOPIC SYLLABLE FWI",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ᎊ",
+    "codepoint": "U+138A",
+    "unicode_name": "ETHIOPIC SYLLABLE FWEE",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ᎋ",
+    "codepoint": "U+138B",
+    "unicode_name": "ETHIOPIC SYLLABLE FWE",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ᎌ",
+    "codepoint": "U+138C",
+    "unicode_name": "ETHIOPIC SYLLABLE SEBATBEIT PWA",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ᎍ",
+    "codepoint": "U+138D",
+    "unicode_name": "ETHIOPIC SYLLABLE PWI",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ᎎ",
+    "codepoint": "U+138E",
+    "unicode_name": "ETHIOPIC SYLLABLE PWEE",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ᎏ",
+    "codepoint": "U+138F",
+    "unicode_name": "ETHIOPIC SYLLABLE PWE",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "᎐",
+    "codepoint": "U+1390",
+    "unicode_name": "ETHIOPIC TONAL MARK YIZET",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "᎑",
+    "codepoint": "U+1391",
+    "unicode_name": "ETHIOPIC TONAL MARK DERET",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "᎒",
+    "codepoint": "U+1392",
+    "unicode_name": "ETHIOPIC TONAL MARK RIKRIK",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "᎓",
+    "codepoint": "U+1393",
+    "unicode_name": "ETHIOPIC TONAL MARK SHORT RIKRIK",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "᎔",
+    "codepoint": "U+1394",
+    "unicode_name": "ETHIOPIC TONAL MARK DIFAT",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "᎕",
+    "codepoint": "U+1395",
+    "unicode_name": "ETHIOPIC TONAL MARK KENAT",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "᎖",
+    "codepoint": "U+1396",
+    "unicode_name": "ETHIOPIC TONAL MARK CHIRET",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "᎗",
+    "codepoint": "U+1397",
+    "unicode_name": "ETHIOPIC TONAL MARK HIDET",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "᎘",
+    "codepoint": "U+1398",
+    "unicode_name": "ETHIOPIC TONAL MARK DERET-HIDET",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "᎙",
+    "codepoint": "U+1399",
+    "unicode_name": "ETHIOPIC TONAL MARK KURT",
+    "block": "ethiopic_supplement"
+  },
+  {
+    "char": "ⶀ",
+    "codepoint": "U+2D80",
+    "unicode_name": "ETHIOPIC SYLLABLE LOA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶁ",
+    "codepoint": "U+2D81",
+    "unicode_name": "ETHIOPIC SYLLABLE MOA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶂ",
+    "codepoint": "U+2D82",
+    "unicode_name": "ETHIOPIC SYLLABLE ROA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶃ",
+    "codepoint": "U+2D83",
+    "unicode_name": "ETHIOPIC SYLLABLE SOA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶄ",
+    "codepoint": "U+2D84",
+    "unicode_name": "ETHIOPIC SYLLABLE SHOA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶅ",
+    "codepoint": "U+2D85",
+    "unicode_name": "ETHIOPIC SYLLABLE BOA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶆ",
+    "codepoint": "U+2D86",
+    "unicode_name": "ETHIOPIC SYLLABLE TOA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶇ",
+    "codepoint": "U+2D87",
+    "unicode_name": "ETHIOPIC SYLLABLE COA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶈ",
+    "codepoint": "U+2D88",
+    "unicode_name": "ETHIOPIC SYLLABLE NOA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶉ",
+    "codepoint": "U+2D89",
+    "unicode_name": "ETHIOPIC SYLLABLE NYOA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶊ",
+    "codepoint": "U+2D8A",
+    "unicode_name": "ETHIOPIC SYLLABLE GLOTTAL OA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶋ",
+    "codepoint": "U+2D8B",
+    "unicode_name": "ETHIOPIC SYLLABLE ZOA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶌ",
+    "codepoint": "U+2D8C",
+    "unicode_name": "ETHIOPIC SYLLABLE DOA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶍ",
+    "codepoint": "U+2D8D",
+    "unicode_name": "ETHIOPIC SYLLABLE DDOA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶎ",
+    "codepoint": "U+2D8E",
+    "unicode_name": "ETHIOPIC SYLLABLE JOA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶏ",
+    "codepoint": "U+2D8F",
+    "unicode_name": "ETHIOPIC SYLLABLE THOA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶐ",
+    "codepoint": "U+2D90",
+    "unicode_name": "ETHIOPIC SYLLABLE CHOA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶑ",
+    "codepoint": "U+2D91",
+    "unicode_name": "ETHIOPIC SYLLABLE PHOA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶒ",
+    "codepoint": "U+2D92",
+    "unicode_name": "ETHIOPIC SYLLABLE POA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶓ",
+    "codepoint": "U+2D93",
+    "unicode_name": "ETHIOPIC SYLLABLE GGWA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶔ",
+    "codepoint": "U+2D94",
+    "unicode_name": "ETHIOPIC SYLLABLE GGWI",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶕ",
+    "codepoint": "U+2D95",
+    "unicode_name": "ETHIOPIC SYLLABLE GGWEE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶖ",
+    "codepoint": "U+2D96",
+    "unicode_name": "ETHIOPIC SYLLABLE GGWE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶠ",
+    "codepoint": "U+2DA0",
+    "unicode_name": "ETHIOPIC SYLLABLE SSA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶡ",
+    "codepoint": "U+2DA1",
+    "unicode_name": "ETHIOPIC SYLLABLE SSU",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶢ",
+    "codepoint": "U+2DA2",
+    "unicode_name": "ETHIOPIC SYLLABLE SSI",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶣ",
+    "codepoint": "U+2DA3",
+    "unicode_name": "ETHIOPIC SYLLABLE SSAA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶤ",
+    "codepoint": "U+2DA4",
+    "unicode_name": "ETHIOPIC SYLLABLE SSEE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶥ",
+    "codepoint": "U+2DA5",
+    "unicode_name": "ETHIOPIC SYLLABLE SSE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶦ",
+    "codepoint": "U+2DA6",
+    "unicode_name": "ETHIOPIC SYLLABLE SSO",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶨ",
+    "codepoint": "U+2DA8",
+    "unicode_name": "ETHIOPIC SYLLABLE CCA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶩ",
+    "codepoint": "U+2DA9",
+    "unicode_name": "ETHIOPIC SYLLABLE CCU",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶪ",
+    "codepoint": "U+2DAA",
+    "unicode_name": "ETHIOPIC SYLLABLE CCI",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶫ",
+    "codepoint": "U+2DAB",
+    "unicode_name": "ETHIOPIC SYLLABLE CCAA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶬ",
+    "codepoint": "U+2DAC",
+    "unicode_name": "ETHIOPIC SYLLABLE CCEE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶭ",
+    "codepoint": "U+2DAD",
+    "unicode_name": "ETHIOPIC SYLLABLE CCE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶮ",
+    "codepoint": "U+2DAE",
+    "unicode_name": "ETHIOPIC SYLLABLE CCO",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶰ",
+    "codepoint": "U+2DB0",
+    "unicode_name": "ETHIOPIC SYLLABLE ZZA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶱ",
+    "codepoint": "U+2DB1",
+    "unicode_name": "ETHIOPIC SYLLABLE ZZU",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶲ",
+    "codepoint": "U+2DB2",
+    "unicode_name": "ETHIOPIC SYLLABLE ZZI",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶳ",
+    "codepoint": "U+2DB3",
+    "unicode_name": "ETHIOPIC SYLLABLE ZZAA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶴ",
+    "codepoint": "U+2DB4",
+    "unicode_name": "ETHIOPIC SYLLABLE ZZEE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶵ",
+    "codepoint": "U+2DB5",
+    "unicode_name": "ETHIOPIC SYLLABLE ZZE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶶ",
+    "codepoint": "U+2DB6",
+    "unicode_name": "ETHIOPIC SYLLABLE ZZO",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶸ",
+    "codepoint": "U+2DB8",
+    "unicode_name": "ETHIOPIC SYLLABLE CCHA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶹ",
+    "codepoint": "U+2DB9",
+    "unicode_name": "ETHIOPIC SYLLABLE CCHU",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶺ",
+    "codepoint": "U+2DBA",
+    "unicode_name": "ETHIOPIC SYLLABLE CCHI",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶻ",
+    "codepoint": "U+2DBB",
+    "unicode_name": "ETHIOPIC SYLLABLE CCHAA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶼ",
+    "codepoint": "U+2DBC",
+    "unicode_name": "ETHIOPIC SYLLABLE CCHEE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶽ",
+    "codepoint": "U+2DBD",
+    "unicode_name": "ETHIOPIC SYLLABLE CCHE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⶾ",
+    "codepoint": "U+2DBE",
+    "unicode_name": "ETHIOPIC SYLLABLE CCHO",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷀ",
+    "codepoint": "U+2DC0",
+    "unicode_name": "ETHIOPIC SYLLABLE QYA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷁ",
+    "codepoint": "U+2DC1",
+    "unicode_name": "ETHIOPIC SYLLABLE QYU",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷂ",
+    "codepoint": "U+2DC2",
+    "unicode_name": "ETHIOPIC SYLLABLE QYI",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷃ",
+    "codepoint": "U+2DC3",
+    "unicode_name": "ETHIOPIC SYLLABLE QYAA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷄ",
+    "codepoint": "U+2DC4",
+    "unicode_name": "ETHIOPIC SYLLABLE QYEE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷅ",
+    "codepoint": "U+2DC5",
+    "unicode_name": "ETHIOPIC SYLLABLE QYE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷆ",
+    "codepoint": "U+2DC6",
+    "unicode_name": "ETHIOPIC SYLLABLE QYO",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷈ",
+    "codepoint": "U+2DC8",
+    "unicode_name": "ETHIOPIC SYLLABLE KYA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷉ",
+    "codepoint": "U+2DC9",
+    "unicode_name": "ETHIOPIC SYLLABLE KYU",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷊ",
+    "codepoint": "U+2DCA",
+    "unicode_name": "ETHIOPIC SYLLABLE KYI",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷋ",
+    "codepoint": "U+2DCB",
+    "unicode_name": "ETHIOPIC SYLLABLE KYAA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷌ",
+    "codepoint": "U+2DCC",
+    "unicode_name": "ETHIOPIC SYLLABLE KYEE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷍ",
+    "codepoint": "U+2DCD",
+    "unicode_name": "ETHIOPIC SYLLABLE KYE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷎ",
+    "codepoint": "U+2DCE",
+    "unicode_name": "ETHIOPIC SYLLABLE KYO",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷐ",
+    "codepoint": "U+2DD0",
+    "unicode_name": "ETHIOPIC SYLLABLE XYA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷑ",
+    "codepoint": "U+2DD1",
+    "unicode_name": "ETHIOPIC SYLLABLE XYU",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷒ",
+    "codepoint": "U+2DD2",
+    "unicode_name": "ETHIOPIC SYLLABLE XYI",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷓ",
+    "codepoint": "U+2DD3",
+    "unicode_name": "ETHIOPIC SYLLABLE XYAA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷔ",
+    "codepoint": "U+2DD4",
+    "unicode_name": "ETHIOPIC SYLLABLE XYEE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷕ",
+    "codepoint": "U+2DD5",
+    "unicode_name": "ETHIOPIC SYLLABLE XYE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷖ",
+    "codepoint": "U+2DD6",
+    "unicode_name": "ETHIOPIC SYLLABLE XYO",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷘ",
+    "codepoint": "U+2DD8",
+    "unicode_name": "ETHIOPIC SYLLABLE GYA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷙ",
+    "codepoint": "U+2DD9",
+    "unicode_name": "ETHIOPIC SYLLABLE GYU",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷚ",
+    "codepoint": "U+2DDA",
+    "unicode_name": "ETHIOPIC SYLLABLE GYI",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷛ",
+    "codepoint": "U+2DDB",
+    "unicode_name": "ETHIOPIC SYLLABLE GYAA",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷜ",
+    "codepoint": "U+2DDC",
+    "unicode_name": "ETHIOPIC SYLLABLE GYEE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷝ",
+    "codepoint": "U+2DDD",
+    "unicode_name": "ETHIOPIC SYLLABLE GYE",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ⷞ",
+    "codepoint": "U+2DDE",
+    "unicode_name": "ETHIOPIC SYLLABLE GYO",
+    "block": "ethiopic_extended"
+  },
+  {
+    "char": "ꬁ",
+    "codepoint": "U+AB01",
+    "unicode_name": "ETHIOPIC SYLLABLE TTHU",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬂ",
+    "codepoint": "U+AB02",
+    "unicode_name": "ETHIOPIC SYLLABLE TTHI",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬃ",
+    "codepoint": "U+AB03",
+    "unicode_name": "ETHIOPIC SYLLABLE TTHAA",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬄ",
+    "codepoint": "U+AB04",
+    "unicode_name": "ETHIOPIC SYLLABLE TTHEE",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬅ",
+    "codepoint": "U+AB05",
+    "unicode_name": "ETHIOPIC SYLLABLE TTHE",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬆ",
+    "codepoint": "U+AB06",
+    "unicode_name": "ETHIOPIC SYLLABLE TTHO",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬉ",
+    "codepoint": "U+AB09",
+    "unicode_name": "ETHIOPIC SYLLABLE DDHU",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬊ",
+    "codepoint": "U+AB0A",
+    "unicode_name": "ETHIOPIC SYLLABLE DDHI",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬋ",
+    "codepoint": "U+AB0B",
+    "unicode_name": "ETHIOPIC SYLLABLE DDHAA",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬌ",
+    "codepoint": "U+AB0C",
+    "unicode_name": "ETHIOPIC SYLLABLE DDHEE",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬍ",
+    "codepoint": "U+AB0D",
+    "unicode_name": "ETHIOPIC SYLLABLE DDHE",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬎ",
+    "codepoint": "U+AB0E",
+    "unicode_name": "ETHIOPIC SYLLABLE DDHO",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬑ",
+    "codepoint": "U+AB11",
+    "unicode_name": "ETHIOPIC SYLLABLE DZU",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬒ",
+    "codepoint": "U+AB12",
+    "unicode_name": "ETHIOPIC SYLLABLE DZI",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬓ",
+    "codepoint": "U+AB13",
+    "unicode_name": "ETHIOPIC SYLLABLE DZAA",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬔ",
+    "codepoint": "U+AB14",
+    "unicode_name": "ETHIOPIC SYLLABLE DZEE",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬕ",
+    "codepoint": "U+AB15",
+    "unicode_name": "ETHIOPIC SYLLABLE DZE",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬖ",
+    "codepoint": "U+AB16",
+    "unicode_name": "ETHIOPIC SYLLABLE DZO",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬠ",
+    "codepoint": "U+AB20",
+    "unicode_name": "ETHIOPIC SYLLABLE CCHHA",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬡ",
+    "codepoint": "U+AB21",
+    "unicode_name": "ETHIOPIC SYLLABLE CCHHU",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬢ",
+    "codepoint": "U+AB22",
+    "unicode_name": "ETHIOPIC SYLLABLE CCHHI",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬣ",
+    "codepoint": "U+AB23",
+    "unicode_name": "ETHIOPIC SYLLABLE CCHHAA",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬤ",
+    "codepoint": "U+AB24",
+    "unicode_name": "ETHIOPIC SYLLABLE CCHHEE",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬥ",
+    "codepoint": "U+AB25",
+    "unicode_name": "ETHIOPIC SYLLABLE CCHHE",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬦ",
+    "codepoint": "U+AB26",
+    "unicode_name": "ETHIOPIC SYLLABLE CCHHO",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬨ",
+    "codepoint": "U+AB28",
+    "unicode_name": "ETHIOPIC SYLLABLE BBA",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬩ",
+    "codepoint": "U+AB29",
+    "unicode_name": "ETHIOPIC SYLLABLE BBU",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬪ",
+    "codepoint": "U+AB2A",
+    "unicode_name": "ETHIOPIC SYLLABLE BBI",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬫ",
+    "codepoint": "U+AB2B",
+    "unicode_name": "ETHIOPIC SYLLABLE BBAA",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬬ",
+    "codepoint": "U+AB2C",
+    "unicode_name": "ETHIOPIC SYLLABLE BBEE",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬭ",
+    "codepoint": "U+AB2D",
+    "unicode_name": "ETHIOPIC SYLLABLE BBE",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "ꬮ",
+    "codepoint": "U+AB2E",
+    "unicode_name": "ETHIOPIC SYLLABLE BBO",
+    "block": "ethiopic_extended_a"
+  },
+  {
+    "char": "𞟠",
+    "codepoint": "U+1E7E0",
+    "unicode_name": "ETHIOPIC SYLLABLE HHYA",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟡",
+    "codepoint": "U+1E7E1",
+    "unicode_name": "ETHIOPIC SYLLABLE HHYU",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟢",
+    "codepoint": "U+1E7E2",
+    "unicode_name": "ETHIOPIC SYLLABLE HHYI",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟣",
+    "codepoint": "U+1E7E3",
+    "unicode_name": "ETHIOPIC SYLLABLE HHYAA",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟤",
+    "codepoint": "U+1E7E4",
+    "unicode_name": "ETHIOPIC SYLLABLE HHYEE",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟥",
+    "codepoint": "U+1E7E5",
+    "unicode_name": "ETHIOPIC SYLLABLE HHYE",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟦",
+    "codepoint": "U+1E7E6",
+    "unicode_name": "ETHIOPIC SYLLABLE HHYO",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟨",
+    "codepoint": "U+1E7E8",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE HHWA",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟩",
+    "codepoint": "U+1E7E9",
+    "unicode_name": "ETHIOPIC SYLLABLE HHWI",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟪",
+    "codepoint": "U+1E7EA",
+    "unicode_name": "ETHIOPIC SYLLABLE HHWEE",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟫",
+    "codepoint": "U+1E7EB",
+    "unicode_name": "ETHIOPIC SYLLABLE HHWE",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟭",
+    "codepoint": "U+1E7ED",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE MWI",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟮",
+    "codepoint": "U+1E7EE",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE MWEE",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟰",
+    "codepoint": "U+1E7F0",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE QWI",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟱",
+    "codepoint": "U+1E7F1",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE QWEE",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟲",
+    "codepoint": "U+1E7F2",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE QWE",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟳",
+    "codepoint": "U+1E7F3",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE BWI",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟴",
+    "codepoint": "U+1E7F4",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE BWEE",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟵",
+    "codepoint": "U+1E7F5",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE KWI",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟶",
+    "codepoint": "U+1E7F6",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE KWEE",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟷",
+    "codepoint": "U+1E7F7",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE KWE",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟸",
+    "codepoint": "U+1E7F8",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE GWI",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟹",
+    "codepoint": "U+1E7F9",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE GWEE",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟺",
+    "codepoint": "U+1E7FA",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE GWE",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟻",
+    "codepoint": "U+1E7FB",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE FWI",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟼",
+    "codepoint": "U+1E7FC",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE FWEE",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟽",
+    "codepoint": "U+1E7FD",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE PWI",
+    "block": "ethiopic_extended_b"
+  },
+  {
+    "char": "𞟾",
+    "codepoint": "U+1E7FE",
+    "unicode_name": "ETHIOPIC SYLLABLE GURAGE PWEE",
+    "block": "ethiopic_extended_b"
+  }
+]
