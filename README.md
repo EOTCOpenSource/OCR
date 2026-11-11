@@ -264,3 +264,5 @@ If you care about:
 - Open-source collaboration
 
 we invite you to contribute and help shape the future of Ethiopian Orthodox digital preservation.
+
+don't forget to fork and work on it
